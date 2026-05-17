@@ -1,0 +1,75 @@
+.editor {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 24px 32px;
+}
+
+.empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: #999;
+  font-size: 15px;
+}
+
+.titleInput {
+  font-size: 22px;
+  font-weight: 600;
+  border: none;
+  outline: none;
+  padding: 0 0 16px 0;
+  color: #1a1a1a;
+  border-bottom: 1px solid #f0f0f0;
+  margin-bottom: 20px;
+}
+
+.titleInput::placeholder {
+  color: #d0d0d0;
+}
+
+.textarea {
+  flex: 1;
+  border: none;
+  outline: none;
+  resize: none;
+  font-size: 15px;
+  font-family: "SF Mono", "Fira Code", "Consolas", monospace;
+  line-height: 1.7;
+  color: #333;
+  padding: 0;
+}
+
+.textarea::placeholder {
+  color: #d0d0d0;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 16px;
+  border-top: 1px solid #f0f0f0;
+  margin-top: auto;
+}
+
+.saveBtn {
+  padding: 8px 24px;
+  background: #1677ff;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.saveBtn:hover:not(:disabled) {
+  background: #4096ff;
+}
+
+.saveBtn:disabled {
+  background: #d9d9d9;
+  cursor: not-allowed;
+}
